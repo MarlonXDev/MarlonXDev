@@ -45,8 +45,6 @@ i'm the owner and lead dev at [Furlumin](https://furlumin.de) and Lootsucht. i m
   <img src="https://streak-stats.demolab.com/?user=MarlonXDev&background=0D1117&border=30363D&stroke=30363D&ring=FF8A3D&fire=FF8A3D&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=FF8A3D&sideLabels=8B949E&dates=6E7681&border_radius=10" height="150" alt="Contribution streak">
 </p>
 
-<img src="profile-3d-contrib/profile-3d.svg" width="100%" alt="3D contribution calendar">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarlonXDev/MarlonXDev/main/profile/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/MarlonXDev/MarlonXDev/main/profile/snake-light.svg" width="100%" alt="Contribution graph with snake">
