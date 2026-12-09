@@ -15,7 +15,7 @@ permissions:
 
 concurrency:
   group: profile-cards
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   cards:
@@ -39,14 +39,6 @@ jobs:
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=340&bg_color=0d1117&border_color=30363d&title_color=ff8a3d&text_color=c9d1d9&border_radius=10
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
-
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/snake-light.svg?color_snake=#e8650f&color_dots=#ebedf0,#ffd9b8,#ffb173,#ff8a3d,#d9580a
-            profile/snake-dark.svg?palette=github-dark&color_snake=#ff8a3d&color_dots=#161b22,#4a2410,#8a3d12,#d9661a,#ff8a3d
 
       - name: Commit cards
         run: |
