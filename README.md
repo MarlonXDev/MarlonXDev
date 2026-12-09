@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="profile/header.svg" width="100%" alt="Nyrexfur, main account MarlonXDev">
+  <img src="profile/header.svg" width="100%" alt="NyrexFur, main account MarlonXDev">
 </p>
 
 <p align="center">
-  <a href="https://furlumin.de"><img src="https://img.shields.io/badge/Furlumin-website-0d1117?style=for-the-badge&labelColor=ff8a3d&color=0d1117" alt="Furlumin website"></a>
-  <a href="https://discord.gg/7ZW4jztRud"><img src="https://img.shields.io/badge/Discord-Furlumin-0d1117?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" alt="Furlumin Discord"></a>
-  <a href="https://vrc.group/FURLUM.4694"><img src="https://img.shields.io/badge/VRChat-Group-0d1117?style=for-the-badge&logo=vrchat&logoColor=white&labelColor=1f2328" alt="Furlumin VRChat group"></a>
-  <a href="https://nyrexstore.booth.pm/"><img src="https://img.shields.io/badge/BOOTH-NyrexStore-0d1117?style=for-the-badge&labelColor=fc4d50" alt="NyrexStore on BOOTH"></a>
+  <a href="https://furlumin.de"><img src="https://img.shields.io/badge/Furlumin-website-21262d?style=for-the-badge&labelColor=ff8a3d" alt="Furlumin website"></a>
+  <a href="https://discord.gg/7ZW4jztRud"><img src="https://img.shields.io/badge/Discord-Furlumin-21262d?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" alt="Furlumin Discord"></a>
+  <a href="https://vrc.group/FURLUM.4694"><img src="https://img.shields.io/badge/VRChat-Group-21262d?style=for-the-badge&logo=vrchat&logoColor=white&labelColor=1f2328" alt="Furlumin VRChat group"></a>
+  <a href="https://nyrexstore.booth.pm/"><img src="https://img.shields.io/badge/BOOTH-NyrexStore-21262d?style=for-the-badge&labelColor=fc4d50" alt="NyrexStore on BOOTH"></a>
   <img src="https://komarev.com/ghpvc/?username=MarlonXDev&style=for-the-badge&color=ff8a3d&label=views" alt="Profile views">
 </p>
 
 <img align="right" src="profile/stats.svg" width="430" alt="GitHub stats">
 
-**Nyrexfur** · main account [@MarlonXDev](https://github.com/MarlonXDev)
+**NyrexFur** · main account [@MarlonXDev](https://github.com/MarlonXDev)
 
 **Project Lead** · [Furlumin](https://furlumin.de) · Lootsucht<br>
 **Working on** · [NyrexVJ](https://github.com/MarlonXDev/NyrexVJ) · [LagHound](https://github.com/MarlonXDev/VRChat-FPS)<br>
