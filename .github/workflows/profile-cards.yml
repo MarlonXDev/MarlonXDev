@@ -28,7 +28,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&custom_title=Nyrexfur's GitHub Stats&show_icons=true&include_all_commits=true&count_private=true&show=prs_merged,reviews&rank_icon=github&bg_color=0d1117&border_color=30363d&title_color=ff8a3d&icon_color=ff8a3d&text_color=c9d1d9&ring_color=ff8a3d&border_radius=10
+          options: username=${{ github.repository_owner }}&custom_title=NyrexFur's GitHub Stats&show_icons=true&include_all_commits=true&count_private=true&show=prs_merged,reviews&hide=contribs&rank_icon=github&bg_color=0d1117&border_color=30363d&title_color=ff8a3d&icon_color=ff8a3d&text_color=c9d1d9&ring_color=ff8a3d&border_radius=10
           path: profile/stats.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
