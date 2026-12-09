@@ -1,30 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170" role="img" aria-label="NyrexFur">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="230" viewBox="0 0 1280 230" role="img" aria-label="NyrexFur, aka MarlonXDev">
 <defs>
-<g id="paw" fill="#ff8a3d">
-<ellipse cx="0" cy="5" rx="9" ry="7.5"/>
-<ellipse cx="-10" cy="-6" rx="3.2" ry="4"/>
-<ellipse cx="-3.5" cy="-11" rx="3.2" ry="4"/>
-<ellipse cx="3.5" cy="-11" rx="3.2" ry="4"/>
-<ellipse cx="10" cy="-6" rx="3.2" ry="4"/>
-</g>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+<stop offset="0" stop-color="#f0f6fc"/>
+<stop offset="0.42" stop-color="#f0f6fc"/>
+<stop offset="0.5" stop-color="#ffb070"/>
+<stop offset="0.58" stop-color="#f0f6fc"/>
+<stop offset="1" stop-color="#f0f6fc"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="5s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.84" cy="0.5" r="0.45">
+<stop offset="0" stop-color="#ff8a3d" stop-opacity=".22"/>
+<stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+</radialGradient>
+<filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+<feGaussianBlur stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="c"><rect width="1280" height="230" rx="16"/></clipPath>
 </defs>
 <style>
-.p use{animation:step 4.2s ease-in-out infinite}
-@keyframes step{0%,100%{opacity:.15}50%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.p use{animation:none}}
+.w line{stroke:#ff8a3d;stroke-width:1.6;stroke-linecap:round;animation:flick 3s ease-in-out infinite}
+.w circle{fill:#ffc58f}
+.w path{fill:#ff8a3d}
+@keyframes flick{0%,100%{stroke-opacity:.95}50%{stroke-opacity:.35}}
+.pt circle{fill:#ff8a3d;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-120px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.w line,.pt circle{animation:none}}
 text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}
+.mono{font-family:Consolas,"SF Mono",Menlo,"DejaVu Sans Mono",monospace}
 </style>
-<rect x=".5" y=".5" width="1279" height="169" rx="14" fill="#0d1117" stroke="#30363d"/>
-<text x="60" y="98" font-size="64" font-weight="700" fill="#f0f6fc">NyrexFur</text>
-<text x="63" y="132" font-size="20" fill="#8b949e">aka <tspan fill="#ff8a3d">@MarlonXDev</tspan></text>
-<g class="p">
-<use href="#paw" transform="translate(760 84) rotate(78) scale(1.15)" opacity="0.18" style="animation-delay:0.0s"/>
-<use href="#paw" transform="translate(828 112) rotate(102) scale(1.15)" opacity="0.32" style="animation-delay:0.35s"/>
-<use href="#paw" transform="translate(896 84) rotate(78) scale(1.15)" opacity="0.45" style="animation-delay:0.7s"/>
-<use href="#paw" transform="translate(964 112) rotate(102) scale(1.15)" opacity="0.59" style="animation-delay:1.05s"/>
-<use href="#paw" transform="translate(1032 84) rotate(78) scale(1.15)" opacity="0.73" style="animation-delay:1.4s"/>
-<use href="#paw" transform="translate(1100 112) rotate(102) scale(1.15)" opacity="0.86" style="animation-delay:1.75s"/>
-<use href="#paw" transform="translate(1168 84) rotate(78) scale(1.15)" opacity="1.0" style="animation-delay:2.1s"/>
+<g clip-path="url(#c)">
+<rect width="1280" height="230" fill="#0b0e14"/>
+<rect width="1280" height="230" fill="url(#glow)"/>
+<g class="pt"><circle cx="882" cy="98" r="1.7" style="animation-duration:5.2s;animation-delay:-5.6s"/><circle cx="670" cy="142" r="1.2" style="animation-duration:6.7s;animation-delay:-0.7s"/><circle cx="577" cy="215" r="1.0" style="animation-duration:6.3s;animation-delay:-9.1s"/><circle cx="1041" cy="136" r="2.4" style="animation-duration:7.4s;animation-delay:-0.7s"/><circle cx="1204" cy="90" r="2.1" style="animation-duration:6.6s;animation-delay:-0.9s"/><circle cx="900" cy="43" r="2.3" style="animation-duration:9.5s;animation-delay:-1.2s"/><circle cx="812" cy="220" r="1.1" style="animation-duration:5.4s;animation-delay:-8.0s"/><circle cx="741" cy="214" r="1.8" style="animation-duration:7.7s;animation-delay:-1.9s"/><circle cx="694" cy="147" r="1.9" style="animation-duration:5.7s;animation-delay:-4.2s"/><circle cx="777" cy="40" r="1.4" style="animation-duration:10.8s;animation-delay:-8.0s"/><circle cx="871" cy="45" r="1.3" style="animation-duration:7.4s;animation-delay:-8.5s"/><circle cx="1217" cy="187" r="1.1" style="animation-duration:10.9s;animation-delay:-2.1s"/><circle cx="824" cy="42" r="2.1" style="animation-duration:7.0s;animation-delay:-3.0s"/><circle cx="635" cy="59" r="1.1" style="animation-duration:8.5s;animation-delay:-2.4s"/><circle cx="1175" cy="134" r="1.5" style="animation-duration:7.7s;animation-delay:-9.6s"/><circle cx="1055" cy="187" r="1.2" style="animation-duration:7.3s;animation-delay:-6.3s"/><circle cx="878" cy="98" r="2.1" style="animation-duration:6.5s;animation-delay:-1.9s"/><circle cx="1204" cy="181" r="1.3" style="animation-duration:10.7s;animation-delay:-8.8s"/><circle cx="1178" cy="60" r="1.6" style="animation-duration:5.6s;animation-delay:-0.4s"/><circle cx="821" cy="101" r="2.0" style="animation-duration:7.3s;animation-delay:-4.2s"/><circle cx="1170" cy="165" r="1.4" style="animation-duration:6.1s;animation-delay:-7.2s"/><circle cx="630" cy="72" r="1.3" style="animation-duration:8.4s;animation-delay:-8.5s"/><circle cx="1189" cy="58" r="1.4" style="animation-duration:10.5s;animation-delay:-2.0s"/><circle cx="576" cy="57" r="1.4" style="animation-duration:7.7s;animation-delay:-0.6s"/><circle cx="740" cy="112" r="1.5" style="animation-duration:8.4s;animation-delay:-1.3s"/><circle cx="930" cy="75" r="2.2" style="animation-duration:10.9s;animation-delay:-6.6s"/></g>
+<g class="w" filter="url(#neon)">
+<line x1="1019" y1="87" x2="1039" y2="17" style="animation-delay:-1.36s"/>
+<line x1="1039" y1="17" x2="1070" y2="65" style="animation-delay:-1.68s"/>
+<line x1="1070" y1="65" x2="1019" y2="87" style="animation-delay:-2.77s"/>
+<line x1="1100" y1="65" x2="1131" y2="17" style="animation-delay:-1.4s"/>
+<line x1="1131" y1="17" x2="1151" y2="87" style="animation-delay:-1.52s"/>
+<line x1="1151" y1="87" x2="1100" y2="65" style="animation-delay:-1.76s"/>
+<line x1="1070" y1="65" x2="1085" y2="89" style="animation-delay:-0.55s"/>
+<line x1="1085" y1="89" x2="1100" y2="65" style="animation-delay:-1.54s"/>
+<line x1="1070" y1="65" x2="1100" y2="65" style="animation-delay:-1.89s"/>
+<line x1="1019" y1="87" x2="1004" y2="131" style="animation-delay:-2.38s"/>
+<line x1="1151" y1="87" x2="1166" y2="131" style="animation-delay:-0.28s"/>
+<line x1="1019" y1="87" x2="1054" y2="122" style="animation-delay:-0.91s"/>
+<line x1="1151" y1="87" x2="1116" y2="122" style="animation-delay:-0.27s"/>
+<line x1="1085" y1="89" x2="1054" y2="122" style="animation-delay:-2.43s"/>
+<line x1="1085" y1="89" x2="1116" y2="122" style="animation-delay:-2.08s"/>
+<line x1="1054" y1="122" x2="1085" y2="138" style="animation-delay:-0.13s"/>
+<line x1="1116" y1="122" x2="1085" y2="138" style="animation-delay:-2.95s"/>
+<line x1="1054" y1="122" x2="1004" y2="131" style="animation-delay:-2.89s"/>
+<line x1="1116" y1="122" x2="1166" y2="131" style="animation-delay:-1.96s"/>
+<line x1="1004" y1="131" x2="1032" y2="175" style="animation-delay:-1.85s"/>
+<line x1="1166" y1="131" x2="1138" y2="175" style="animation-delay:-0.47s"/>
+<line x1="1054" y1="122" x2="1032" y2="175" style="animation-delay:-0.05s"/>
+<line x1="1116" y1="122" x2="1138" y2="175" style="animation-delay:-1.59s"/>
+<line x1="1085" y1="138" x2="1085" y2="173" style="animation-delay:-0.18s"/>
+<line x1="1054" y1="122" x2="1085" y2="173" style="animation-delay:-0.57s"/>
+<line x1="1116" y1="122" x2="1085" y2="173" style="animation-delay:-0.73s"/>
+<line x1="1032" y1="175" x2="1063" y2="195" style="animation-delay:-0.09s"/>
+<line x1="1138" y1="175" x2="1107" y2="195" style="animation-delay:-1.39s"/>
+<line x1="1085" y1="173" x2="1063" y2="195" style="animation-delay:-1.32s"/>
+<line x1="1085" y1="173" x2="1107" y2="195" style="animation-delay:-2.53s"/>
+<line x1="1063" y1="195" x2="1085" y2="197" style="animation-delay:-1.56s"/>
+<line x1="1107" y1="195" x2="1085" y2="197" style="animation-delay:-1.92s"/>
+<line x1="1085" y1="173" x2="1085" y2="197" style="animation-delay:-1.5s"/>
+<line x1="1063" y1="195" x2="1085" y2="217" style="animation-delay:-1.99s"/>
+<line x1="1107" y1="195" x2="1085" y2="217" style="animation-delay:-1.37s"/>
+<line x1="1085" y1="197" x2="1085" y2="217" style="animation-delay:-0.83s"/>
+<line x1="1032" y1="175" x2="1085" y2="217" style="animation-delay:-2.99s"/>
+<line x1="1138" y1="175" x2="1085" y2="217" style="animation-delay:-2.99s"/>
+<line x1="1019" y1="87" x2="1085" y2="89" style="animation-delay:-2.52s"/>
+<line x1="1151" y1="87" x2="1085" y2="89" style="animation-delay:-2.12s"/>
+<circle cx="1019" cy="87" r="2.6"/><circle cx="1039" cy="17" r="2.6"/><circle cx="1070" cy="65" r="2.6"/><circle cx="1100" cy="65" r="2.6"/><circle cx="1131" cy="17" r="2.6"/><circle cx="1151" cy="87" r="2.6"/><circle cx="1085" cy="89" r="2.6"/><circle cx="1004" cy="131" r="2.6"/><circle cx="1166" cy="131" r="2.6"/><circle cx="1054" cy="122" r="2.6"/><circle cx="1116" cy="122" r="2.6"/><circle cx="1085" cy="138" r="2.6"/><circle cx="1032" cy="175" r="2.6"/><circle cx="1138" cy="175" r="2.6"/><circle cx="1085" cy="173" r="2.6"/><circle cx="1085" cy="197" r="2.6"/><circle cx="1085" cy="217" r="2.6"/><circle cx="1063" cy="195" r="2.6"/><circle cx="1107" cy="195" r="2.6"/>
+<path d="M1042 122 L1054 116 L1064 124 Z"/><path d="M1128 122 L1116 116 L1106 124 Z"/>
+<path d="M1076 169 L1094 169 L1085 179 Z"/>
 </g>
-<rect x="60" y="168" width="1160" height="2" fill="#ff8a3d" opacity=".5"/>
+<text x="64" y="118" font-size="82" font-weight="800" letter-spacing="-1.5" fill="url(#name)">NyrexFur</text>
+<text x="68" y="158" class="mono" font-size="20" fill="#8b949e">aka <tspan fill="#ff8a3d">@MarlonXDev</tspan></text>
+<text x="68" y="190" class="mono" font-size="16" fill="#6e7681">c++ · rust · shaders · dmx</text>
+</g>
+<rect x=".5" y=".5" width="1279" height="229" rx="16" fill="none" stroke="#30363d"/>
 </svg>
